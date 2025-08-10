@@ -1,0 +1,135 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root{
+  --nav-bgc: rgb(236, 109, 89);
+  --circle-white-border: white solid;
+  --circle-black-bgc: black;
+}
+
+body{
+  background-color: rgb(251, 238, 224);
+}
+.container{
+  display: grid;
+  padding: 1rem;
+  gap: 1rem;
+  font-family: sans-serif;
+  width: 500px;
+  margin: auto;
+  
+  }
+
+.circle{
+  position: relative;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+.circle-white{
+  position: relative;
+  left:158px;
+  border: var(--circle-white-border);
+  z-index: 3;
+}
+.circle-black{
+  background-color: var(--circle-black-bgc);
+  }
+
+.container nav{
+  display: flex;
+  background: var(--nav-bgc);
+  justify-content: space-between;
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+.container-items{
+  padding: 1.5rem;
+  background-color: rgb(255, 255, 255);
+  border-radius: 1rem;
+}
+.container nav .balance{
+  color: #fff;
+  gap: 1rem;
+}
+
+main{
+  display: grid;
+  gap: 1rem;
+  border-radius: 10px;
+}
+
+main .days-of-week{
+  margin-top: 0;
+  padding-bottom: 1rem;
+}
+
+ul{
+  display: flex;
+  gap: 2.3rem;
+  
+}
+
+li{
+  list-style: none;
+}
+.list4, .list5 .list6, .list7{
+  padding-left: 3px;
+}
+main .items{
+  display:grid;
+  align-items: baseline;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.item{
+  width: 2.5rem;
+  border-radius: 8px;
+}
+main .items .item1{
+  background: rgb(236, 117, 93);
+  height: 2.5rem;
+}
+
+main .items .item2{
+  background: rgb(236, 117, 93);
+  height: 4rem;
+}
+
+main .items .item3{
+ background: rgb(118, 181, 188);
+  height: 6rem;
+
+}
+main .items .item4{
+  background: rgb(236, 117, 93);
+  height: 3.6rem;
+}
+main .items .item5{
+  background: rgb(236, 117, 93);
+  height: 3rem;
+}
+main .items .item6{
+  background: rgb(236, 117, 93);
+  height: 4.5rem;
+}
+main .items .item7{
+  background: rgb(236, 117, 93);
+  height: 4rem;
+}
+
+main h2{
+  padding-bottom: 2rem;
+}
+footer{
+  display: flex;
+  justify-content: space-between;
+  
+  padding-top: 1.5rem;
+  border-top: #000 solid 1px;
+}
